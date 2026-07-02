@@ -10,9 +10,8 @@
 # production
 /build
 
-# data (local sqlite db)
-/data/*.db
-/data/*.db-*
+# data (local sqlite db + uploaded images)
+/data
 
 # misc
 .DS_Store

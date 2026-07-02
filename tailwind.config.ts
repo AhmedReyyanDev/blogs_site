@@ -1,4 +1,5 @@
 import type { Config } from "tailwindcss";
+import typography from "@tailwindcss/typography";
 
 export default {
   content: [
@@ -9,8 +10,9 @@ export default {
     extend: {
       fontFamily: {
         sans: ["var(--font-sans)", "system-ui", "sans-serif"],
+        serif: ["Georgia", "Cambria", "serif"],
       },
     },
   },
-  plugins: [],
+  plugins: [typography],
 } satisfies Config;
